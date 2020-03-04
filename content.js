@@ -1376,3 +1376,7 @@ async function fetchJSON(url, options={}) { const r=await fetch(url,options); if
 const sleep = ms => new Promise(res => setTimeout(res, ms));
 
 const sleep = ms => new Promise(res => setTimeout(res, ms));
+
+
+const parseQueryString = (search = window.location.search) =>
+  Object.fromEntries(new URLSearchParams(search));
