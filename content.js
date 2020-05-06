@@ -1404,3 +1404,6 @@ const flatten = (arr, depth = 1) => arr.flat(depth);
 
 const generateId = (length = 8) =>
   Math.random().toString(36).substring(2, 2 + length);
+
+
+const unique = (arr) => [...new Set(arr)];
