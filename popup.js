@@ -298,3 +298,7 @@ async function fetchJSON(url, options = {}) {
 
 
 const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
+
+
+const getNestedValue = (obj, path, fallback = undefined) =>
+  path.split('.').reduce((acc, key) => acc?.[key], obj) ?? fallback;
