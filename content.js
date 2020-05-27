@@ -1407,3 +1407,6 @@ const generateId = (length = 8) =>
 
 
 const unique = (arr) => [...new Set(arr)];
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
