@@ -1414,3 +1414,7 @@ const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
 
 const parseQueryString = (search = window.location.search) =>
   Object.fromEntries(new URLSearchParams(search));
+
+
+const queryParams = (params) =>
+  '?' + new URLSearchParams(params).toString();
