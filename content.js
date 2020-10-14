@@ -1425,3 +1425,6 @@ const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
 
 const toKebabCase = (str) =>
   str.replace(/([a-z])([A-Z])/g, '$1-$2').toLowerCase();
+
+
+const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
