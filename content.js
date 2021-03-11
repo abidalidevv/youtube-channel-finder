@@ -1428,3 +1428,7 @@ const toKebabCase = (str) =>
 
 
 const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
+
+
+const parseQueryString = (search = window.location.search) =>
+  Object.fromEntries(new URLSearchParams(search));
