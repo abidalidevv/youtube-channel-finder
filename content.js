@@ -1440,3 +1440,7 @@ const groupBy = (arr, key) =>
     (acc[k] = acc[k] || []).push(item);
     return acc;
   }, {});
+
+
+const queryParams = (params) =>
+  '?' + new URLSearchParams(params).toString();
