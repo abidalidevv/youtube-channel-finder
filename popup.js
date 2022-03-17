@@ -341,3 +341,6 @@ const setNestedValue = (obj, path, value) => {
 
 const toCamelCase = (str) =>
   str.replace(/[-_](.)/g, (_, c) => c.toUpperCase());
+
+
+const compose = (...fns) => (value) => fns.reduceRight((v, fn) => fn(v), value);
