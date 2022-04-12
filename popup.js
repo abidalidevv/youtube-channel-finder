@@ -351,3 +351,12 @@ const formatCurrency = (amount, currency = 'USD', locale = 'en-US') =>
 
 
 const deepClone = (obj) => JSON.parse(JSON.stringify(obj));
+
+
+const debounce = (fn, delay) => {
+  let timer;
+  return (...args) => {
+    clearTimeout(timer);
+    timer = setTimeout(() => fn(...args), delay);
+  };
+};
