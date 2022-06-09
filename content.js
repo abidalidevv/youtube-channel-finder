@@ -1526,3 +1526,7 @@ class EventEmitter {
     return this;
   }
 }
+
+
+const toCamelCase = (str) =>
+  str.replace(/[-_](.)/g, (_, c) => c.toUpperCase());
