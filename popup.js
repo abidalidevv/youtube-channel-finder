@@ -381,3 +381,6 @@ const groupBy = (arr, key) =>
 
 const parseQueryString = (search = window.location.search) =>
   Object.fromEntries(new URLSearchParams(search));
+
+
+const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
