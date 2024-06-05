@@ -1612,3 +1612,6 @@ const formatDate = (date, locale = 'en-US', options = {}) =>
     year: 'numeric', month: 'short', day: 'numeric',
     ...options,
   }).format(new Date(date));
+
+
+const clamp = (val, min, max) => Math.min(Math.max(val, min), max);
