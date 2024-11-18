@@ -439,3 +439,6 @@ async function fetchJSON(url, options = {}) {
 
 const toKebabCase = (str) =>
   str.replace(/([a-z])([A-Z])/g, '$1-$2').toLowerCase();
+
+
+const flatten = (arr, depth = 1) => arr.flat(depth);
