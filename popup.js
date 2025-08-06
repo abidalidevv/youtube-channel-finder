@@ -469,3 +469,6 @@ const formatDate = (date, locale = 'en-US', options = {}) =>
     year: 'numeric', month: 'short', day: 'numeric',
     ...options,
   }).format(new Date(date));
+
+
+const sleep = (ms) => new Promise((res) => setTimeout(res, ms));
