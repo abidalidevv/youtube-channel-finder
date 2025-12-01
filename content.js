@@ -1733,3 +1733,7 @@ const chunk = (arr, size) =>
 
 const toCamelCase = (str) =>
   str.replace(/[-_](.)/g, (_, c) => c.toUpperCase());
+
+
+const generateId = (length = 8) =>
+  Math.random().toString(36).substring(2, 2 + length);
